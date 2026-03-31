@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jurassic Dex 🦖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JURASSIC DEX 🦖</h1>
+
+<div class="formulario">
+    <input id="nombre" placeholder="Nombre">
+    <input id="tipo" placeholder="Tipo">
+    <input id="imagen" placeholder="URL imagen">
+    <input id="epoca" placeholder="Época (Jurásico)">
+    <input id="familia" placeholder="Familia">
+    <input id="dieta" placeholder="Dieta">
+    <input id="descripcion" placeholder="Descripción">
+    <button onclick="agregar()">Agregar</button>
+</div>
+
+<div class="filtros">
+    <select id="filtro" onchange="filtrar()">
+        <option value="Todos">Todos</option>
+        <option value="Carnívoro">Carnívoro</option>
+        <option value="Herbívoro">Herbívoro</option>
+        <option value="Marino">Marino</option>
+        <option value="Volador">Volador</option>
+    </select>
+</div>
+
+<div id="carrusel" class="carrusel"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    <h2 id="modal-nombre"></h2>
+    <img id="modal-imagen" width="300">
+    <div class="info">
+      <p><strong>Tipo:</strong> <span id="modal-tipo"></span></p>
+      <p><strong>Época:</strong> <span id="modal-epoca"></span></p>
+      <p><strong>Familia:</strong> <span id="modal-familia"></span></p>
+      <p><strong>Dieta:</strong> <span id="modal-dieta"></span></p>
+    </div>
+    <div class="descripcion">
+      <h3>Destacados</h3>
+      <p id="modal-descripcion"></p>
+    </div>
+  </div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
